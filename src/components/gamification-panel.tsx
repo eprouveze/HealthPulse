@@ -135,7 +135,7 @@ export function GamificationPanel({ gameState }: GamificationPanelProps) {
             {gameState.badges.map((badge) => (
               <div
                 key={badge.id}
-                className="flex items-center gap-1.5 px-2 py-1 bg-gradient-to-r from-yellow-50 to-orange-50 border border-yellow-200 rounded-full"
+                className="flex items-center gap-1.5 px-2 py-1 bg-linear-to-r from-yellow-50 to-orange-50 border border-yellow-200 rounded-full"
                 title={badge.description}
               >
                 <span>{badge.icon}</span>
