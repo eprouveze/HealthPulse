@@ -120,7 +120,7 @@ export function DailyCheckinModal({ isOpen, onClose, todayEntry, onSave }: Daily
             className="fixed left-1/2 top-[5vh] -translate-x-1/2 w-full max-w-lg max-h-[90vh] bg-white rounded-2xl shadow-2xl z-50 flex flex-col"
           >
             {/* Header */}
-            <div className="flex items-center justify-between p-6 border-b flex-shrink-0">
+            <div className="flex items-center justify-between p-6 border-b shrink-0">
               <div>
                 <h2 className="text-xl font-semibold flex items-center gap-2">
                   <Moon className="h-5 w-5" />
@@ -221,7 +221,7 @@ export function DailyCheckinModal({ isOpen, onClose, todayEntry, onSave }: Daily
             </div>
 
             {/* Footer */}
-            <div className="p-6 border-t flex-shrink-0">
+            <div className="p-6 border-t shrink-0">
               <Button onClick={handleSave} disabled={saving} className="w-full" size="lg">
                 {saving ? (
                   "Saving..."
