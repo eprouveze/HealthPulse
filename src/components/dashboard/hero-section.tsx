@@ -54,7 +54,7 @@ export function HeroSection({ stats, gameState, hasCheckedInToday, onCheckIn }: 
   };
 
   return (
-    <Card className="border-l-4 border-primary shadow-lg bg-gradient-to-br from-white to-primary/5 mb-6">
+    <Card className="border-l-4 border-primary shadow-lg bg-linear-to-br from-white to-primary/5 mb-6">
       <CardContent className="pt-6">
         <div className="text-center mb-6">
           <p className="text-sm text-muted-foreground mb-1">Current Weight</p>

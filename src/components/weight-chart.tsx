@@ -54,7 +54,7 @@ export function WeightChart({ data, goalWeight }: WeightChartProps) {
             if (active && payload && payload.length) {
               const data = payload[0].payload;
               return (
-                <div className="rounded-lg border bg-background p-2 shadow-sm">
+                <div className="rounded-lg border bg-background p-2 shadow-xs">
                   <p className="text-sm font-medium">{format(parseISO(data.date), "MMM d, yyyy")}</p>
                   <p className="text-lg font-bold">{data.weight.toFixed(1)} kg</p>
                 </div>
