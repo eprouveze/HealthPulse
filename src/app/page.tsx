@@ -852,7 +852,7 @@ export default function Home() {
 
       {/* Milestones Banner */}
       {highPriorityMilestones.length > 0 && (
-        <Card className="mb-6 border-yellow-400 bg-gradient-to-r from-yellow-50 to-orange-50">
+        <Card className="mb-6 border-yellow-400 bg-linear-to-r from-yellow-50 to-orange-50">
           <CardContent className="py-4">
             <div className="flex items-start justify-between gap-3">
               <div className="flex items-start gap-3">

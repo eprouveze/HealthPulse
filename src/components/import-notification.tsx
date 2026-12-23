@@ -102,10 +102,10 @@ export function ImportNotification({ onImportComplete }: ImportNotificationProps
     <Card
       className={`mb-6 border-2 transition-all ${
         state === "success"
-          ? "border-green-400 bg-gradient-to-r from-green-50 to-emerald-50"
+          ? "border-green-400 bg-linear-to-r from-green-50 to-emerald-50"
           : state === "error"
-          ? "border-red-400 bg-gradient-to-r from-red-50 to-rose-50"
-          : "border-blue-400 bg-gradient-to-r from-blue-50 to-cyan-50"
+          ? "border-red-400 bg-linear-to-r from-red-50 to-rose-50"
+          : "border-blue-400 bg-linear-to-r from-blue-50 to-cyan-50"
       }`}
     >
       <div className="flex items-center justify-between p-4">

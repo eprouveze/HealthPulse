@@ -80,7 +80,7 @@ export function BadgeShowcase({ earnedBadges }: BadgeShowcaseProps) {
                 relative aspect-square rounded-xl p-3 flex flex-col items-center justify-center text-center
                 transition-all duration-200
                 ${badge.earned
-                  ? "bg-gradient-to-br from-yellow-50 to-orange-50 border-2 border-yellow-200 shadow-sm hover:shadow-md cursor-pointer"
+                  ? "bg-linear-to-br from-yellow-50 to-orange-50 border-2 border-yellow-200 shadow-xs hover:shadow-md cursor-pointer"
                   : "bg-muted/50 border border-dashed border-muted-foreground/30"
                 }
               `}
@@ -105,7 +105,7 @@ export function BadgeShowcase({ earnedBadges }: BadgeShowcaseProps) {
 
               {/* Glow effect for earned badges */}
               {badge.earned && (
-                <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-yellow-400/10 to-orange-400/10 pointer-events-none" />
+                <div className="absolute inset-0 rounded-xl bg-linear-to-br from-yellow-400/10 to-orange-400/10 pointer-events-none" />
               )}
             </motion.div>
           ))}
