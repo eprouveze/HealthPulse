@@ -3,7 +3,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { db } from "@/lib/db";
 import { weights, goals, dailySteps, workouts, dailySleep, restingHeartRate, workoutRoutes } from "@/lib/schema";
 import { desc, eq, sql } from "drizzle-orm";
-import { CLAUDE_MODEL } from "@/lib/models";
+import { CLAUDE_MODEL, replyText } from "@/lib/models";
 
 // Personal medical context from environment (optional, for personalized coaching)
 const PERSONAL_CONTEXT = process.env.PERSONAL_MEDICAL_CONTEXT || "";
@@ -441,13 +441,13 @@ ${nutritionContext}`;
       messages,
     });
 
-    const content = response.content[0];
-    if (content.type !== "text") {
+    const text = replyText(response.content);
+    if (text === null) {
       return NextResponse.json({ error: "Unexpected response" }, { status: 500 });
     }
 
     return NextResponse.json({
-      message: content.text,
+      message: text,
       context: {
         current: current.weightKg,
         goal: activeGoal[0]?.targetWeight,
